@@ -1,0 +1,7 @@
+# MySQL Workbench Backups
+*.bak
+*.mwb.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
