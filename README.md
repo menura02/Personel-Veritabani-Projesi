@@ -6,7 +6,6 @@ Bu proje, bir personel veritabanının tasarım ve geliştirme süreçlerini iç
 
 *   **asama_1 (Tasarım Aşaması):** Veritabanı tasarımını, varlık-ilişki (ER) diyagramlarını (Chen ve Kazayağı modelleri) ve tasarım dokümanlarını içerir.
 *   **asama_2 (Kodlama ve Uygulama Aşaması):** Tasarlanan veritabanının MySQL ortamında oluşturulması için gerekli SQL scriptlerini içerir (`schema.sql`, `data.sql`, `queries.sql`).
-*   **ekampus:** Proje ödev konuları ve değerlendirme kriterleri gibi referans dokümanları içerir.
 
 ## SQL Dosyaları Hakkında (Aşama 2)
 
